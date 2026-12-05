@@ -71,43 +71,43 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-05T02:37+05:30",
-   "last_checked": "2026-12-05T02:37+05:30"
+   "last_success": "2026-12-05T17:59+05:30",
+   "last_checked": "2026-12-05T17:59+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
    "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
    "data": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "unit": "Rs per kg",
     "auctions": [
      {
-      "date": "2026-12-04",
-      "auctioneer": "Rns Spices",
-      "lots": 207.0,
-      "arrived_kg": 55665.6,
-      "sold_kg": 54985.1,
-      "max": 3545.0,
-      "min": 2548.0,
-      "avg": 2825.37
+      "date": "2026-12-05",
+      "auctioneer": "Cardamom Growersforever Private Limited",
+      "lots": 140.0,
+      "arrived_kg": 24640.3,
+      "sold_kg": 23097.7,
+      "max": 3052.0,
+      "min": 2308.0,
+      "avg": 2673.06
      },
      {
-      "date": "2026-12-04",
-      "auctioneer": "Idukki Mahila Cardamom Producer Company Limited",
-      "lots": 204.0,
-      "arrived_kg": 52806.5,
-      "sold_kg": 49820.5,
-      "max": 3502.0,
-      "min": 2494.0,
-      "avg": 2736.41
+      "date": "2026-12-05",
+      "auctioneer": "Speciality Indian Food Parks Exports Private Limited",
+      "lots": 223.0,
+      "arrived_kg": 71559.2,
+      "sold_kg": 71038.7,
+      "max": 3522.0,
+      "min": 2466.0,
+      "avg": 2740.85
      }
     ],
-    "weighted_average": 2783.08
+    "weighted_average": 2724.22
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-05T02:37+05:30",
-   "last_checked": "2026-12-05T02:37+05:30"
+   "last_success": "2026-12-05T17:59+05:30",
+   "last_checked": "2026-12-05T17:59+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
@@ -141,9 +141,9 @@
    "status": "stale",
    "error": "SourceError: No pepper rows found",
    "last_success": "2026-12-04T13:36+05:30",
-   "last_checked": "2026-12-05T02:37+05:30"
+   "last_checked": "2026-12-05T17:59+05:30"
   }
  },
- "generated": "2026-12-05T02:37+05:30",
+ "generated": "2026-12-05T17:59+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
