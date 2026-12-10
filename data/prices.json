@@ -4,9 +4,9 @@
    "source": "Coffee Board of India, Daily Coffee Market Report",
    "url": "https://coffeeboard.gov.in/Market_Info.aspx",
    "data": {
-    "report_date": "2026-12-09",
+    "report_date": "2026-12-10",
     "raw_karnataka": {
-     "as_on": "2026-12-08",
+     "as_on": "2026-12-09",
      "unit": "Rs per 50 kg",
      "prices": {
       "arabica_parchment": {
@@ -18,132 +18,132 @@
        "high": 12000.0
       },
       "robusta_parchment": {
-       "low": 16000.0,
-       "high": 16500.0
+       "low": 15500.0,
+       "high": 16000.0
       },
       "robusta_cherry": {
-       "low": 8900.0,
-       "high": 9800.0
+       "low": 8600.0,
+       "high": 9300.0
       }
      }
     },
     "futures": {
-     "as_on": "2026-12-08",
+     "as_on": "2026-12-09",
      "arabica_new_york": [
       {
        "month": "Dec-2026",
-       "us_cents_lb": 273.65,
-       "inr_kg": 558.41
+       "us_cents_lb": 278.75,
+       "inr_kg": 568.39
       },
       {
        "month": "Mar-2027",
-       "us_cents_lb": 269.95,
-       "inr_kg": 550.86
+       "us_cents_lb": 275.0,
+       "inr_kg": 560.74
       },
       {
        "month": "May-2027",
-       "us_cents_lb": 263.7,
-       "inr_kg": 538.11
+       "us_cents_lb": 268.7,
+       "inr_kg": 547.89
       }
      ],
      "robusta_europe": [
       {
        "month": "Jan-2027",
-       "usd_tonne": 2717.0,
-       "us_cents_lb": 123.24,
-       "inr_kg": 251.49
+       "usd_tonne": 2780.0,
+       "us_cents_lb": 126.1,
+       "inr_kg": 257.12
       },
       {
        "month": "Mar-2027",
-       "usd_tonne": 2728.0,
-       "us_cents_lb": 123.74,
-       "inr_kg": 252.5
+       "usd_tonne": 2785.0,
+       "us_cents_lb": 126.33,
+       "inr_kg": 257.58
       },
       {
        "month": "May-2027",
-       "usd_tonne": 2701.0,
-       "us_cents_lb": 122.52,
-       "inr_kg": 250.0
+       "usd_tonne": 2761.0,
+       "us_cents_lb": 125.24,
+       "inr_kg": 255.36
       }
      ]
     },
-    "inr_per_usd": 92.56
+    "inr_per_usd": 92.49
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-10T09:00+05:30",
-   "last_checked": "2026-12-10T09:00+05:30"
+   "last_success": "2026-12-11T00:18+05:30",
+   "last_checked": "2026-12-11T00:18+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
    "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
    "data": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "unit": "Rs per kg",
     "auctions": [
      {
-      "date": "2026-12-09",
-      "auctioneer": "Spice More Trading Company, Kumily",
-      "lots": 139.0,
-      "arrived_kg": 49865.6,
-      "sold_kg": 49624.0,
-      "max": 3104.0,
-      "min": 2274.0,
-      "avg": 2684.17
+      "date": "2026-12-10",
+      "auctioneer": "Mas Enterprises, Vandanmettu",
+      "lots": 204.0,
+      "arrived_kg": 60495.9,
+      "sold_kg": 60495.9,
+      "max": 3519.0,
+      "min": 2475.0,
+      "avg": 2708.88
      },
      {
-      "date": "2026-12-09",
-      "auctioneer": "Idukki Dist.Traditional Cardamom Producer Company Ltd",
-      "lots": 227.0,
-      "arrived_kg": 56441.3,
-      "sold_kg": 55966.8,
-      "max": 3322.0,
-      "min": 2354.0,
-      "avg": 2702.7
+      "date": "2026-12-10",
+      "auctioneer": "Header Systems (India) Limited, Nedumkandam",
+      "lots": 236.0,
+      "arrived_kg": 69402.5,
+      "sold_kg": 65664.5,
+      "max": 3109.0,
+      "min": 2326.0,
+      "avg": 2657.03
      }
     ],
-    "weighted_average": 2693.99
+    "weighted_average": 2681.89
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-10T09:00+05:30",
-   "last_checked": "2026-12-10T09:00+05:30"
+   "last_success": "2026-12-11T00:18+05:30",
+   "last_checked": "2026-12-11T00:18+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
    "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
    "data": {
-    "date": "2026-12-02",
+    "date": "2026-12-10",
     "unit": "Rs per kg",
     "markets": [
      {
-      "date": "2026-12-02",
+      "date": "2026-12-10",
       "market": "Cochin",
       "state": "Kerala",
       "grade": "Garbled",
       "source": "IPSTA",
       "min": null,
       "max": null,
-      "avg": 762.0
+      "avg": 765.0
      },
      {
-      "date": "2026-12-02",
+      "date": "2026-12-10",
       "market": "Cochin",
       "state": "Kerala",
       "grade": "Ungarbled",
       "source": "IPSTA",
       "min": null,
       "max": null,
-      "avg": 742.0
+      "avg": 745.0
      }
     ]
    },
-   "status": "stale",
-   "error": "SourceError: No pepper rows found",
-   "last_success": "2026-12-04T13:36+05:30",
-   "last_checked": "2026-12-10T09:00+05:30"
+   "status": "ok",
+   "error": null,
+   "last_success": "2026-12-11T00:18+05:30",
+   "last_checked": "2026-12-11T00:18+05:30"
   }
  },
- "generated": "2026-12-10T09:00+05:30",
+ "generated": "2026-12-11T00:18+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
