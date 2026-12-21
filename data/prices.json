@@ -71,8 +71,8 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-21T16:34+05:30",
-   "last_checked": "2026-12-21T16:34+05:30"
+   "last_success": "2026-12-22T02:45+05:30",
+   "last_checked": "2026-12-22T02:45+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
@@ -106,18 +106,18 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-21T16:34+05:30",
-   "last_checked": "2026-12-21T16:34+05:30"
+   "last_success": "2026-12-22T02:45+05:30",
+   "last_checked": "2026-12-22T02:45+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
    "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
    "data": {
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "unit": "Rs per kg",
     "markets": [
      {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "market": "Cochin",
       "state": "Kerala",
       "grade": "Garbled",
@@ -127,7 +127,7 @@
       "avg": 759.0
      },
      {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "market": "Cochin",
       "state": "Kerala",
       "grade": "Ungarbled",
@@ -140,10 +140,10 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-21T16:34+05:30",
-   "last_checked": "2026-12-21T16:34+05:30"
+   "last_success": "2026-12-22T02:45+05:30",
+   "last_checked": "2026-12-22T02:45+05:30"
   }
  },
- "generated": "2026-12-21T16:34+05:30",
+ "generated": "2026-12-22T02:45+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
