@@ -4,9 +4,9 @@
    "source": "Coffee Board of India, Daily Coffee Market Report",
    "url": "https://coffeeboard.gov.in/Market_Info.aspx",
    "data": {
-    "report_date": "2026-12-23",
+    "report_date": "2026-12-24",
     "raw_karnataka": {
-     "as_on": "2026-12-22",
+     "as_on": "2026-12-23",
      "unit": "Rs per 50 kg",
      "prices": {
       "arabica_parchment": {
@@ -28,86 +28,86 @@
      }
     },
     "futures": {
-     "as_on": "2026-12-22",
+     "as_on": "2026-12-23",
      "arabica_new_york": [
       {
        "month": "Mar-2027",
-       "us_cents_lb": 280.4,
-       "inr_kg": 574.53
+       "us_cents_lb": 295.45,
+       "inr_kg": 605.24
       },
       {
        "month": "May-2027",
-       "us_cents_lb": 272.25,
-       "inr_kg": 557.83
+       "us_cents_lb": 285.7,
+       "inr_kg": 585.27
       },
       {
        "month": "Jul-2027",
-       "us_cents_lb": 267.25,
-       "inr_kg": 547.59
+       "us_cents_lb": 279.3,
+       "inr_kg": 572.16
       }
      ],
      "robusta_europe": [
       {
        "month": "Jan-2027",
-       "usd_tonne": 2823.0,
-       "us_cents_lb": 128.05,
-       "inr_kg": 262.37
+       "usd_tonne": 2828.0,
+       "us_cents_lb": 128.28,
+       "inr_kg": 262.78
       },
       {
        "month": "Mar-2027",
-       "usd_tonne": 2840.0,
-       "us_cents_lb": 128.82,
-       "inr_kg": 263.95
+       "usd_tonne": 2857.0,
+       "us_cents_lb": 129.59,
+       "inr_kg": 265.47
       },
       {
        "month": "May-2027",
-       "usd_tonne": 2818.0,
-       "us_cents_lb": 127.82,
-       "inr_kg": 261.9
+       "usd_tonne": 2835.0,
+       "us_cents_lb": 128.59,
+       "inr_kg": 263.43
       }
      ]
     },
-    "inr_per_usd": 92.94
+    "inr_per_usd": 92.92
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-24T00:44+05:30",
-   "last_checked": "2026-12-24T00:44+05:30"
+   "last_success": "2026-12-24T16:20+05:30",
+   "last_checked": "2026-12-24T16:20+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
    "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
    "data": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "unit": "Rs per kg",
     "auctions": [
      {
-      "date": "2026-12-23",
-      "auctioneer": "Header Systems (India) Limited, Nedumkandam",
-      "lots": 158.0,
-      "arrived_kg": 43899.2,
-      "sold_kg": 41842.7,
-      "max": 3142.0,
-      "min": 2306.0,
-      "avg": 2671.48
+      "date": "2026-12-24",
+      "auctioneer": "Cardamom Planters' Association, Santhanpara",
+      "lots": 96.0,
+      "arrived_kg": 19056.1,
+      "sold_kg": 18340.7,
+      "max": 3073.0,
+      "min": 2258.0,
+      "avg": 2640.19
      },
      {
-      "date": "2026-12-23",
-      "auctioneer": "Mas Enterprises, Vandanmettu",
-      "lots": 168.0,
-      "arrived_kg": 45873.5,
-      "sold_kg": 45162.1,
-      "max": 3516.0,
-      "min": 2391.0,
-      "avg": 2738.37
+      "date": "2026-12-24",
+      "auctioneer": "Cardamom Planters' Association, Santhanpara",
+      "lots": 96.0,
+      "arrived_kg": 19056.1,
+      "sold_kg": 18340.7,
+      "max": 3073.0,
+      "min": 2258.0,
+      "avg": 2640.19
      }
     ],
-    "weighted_average": 2706.2
+    "weighted_average": 2640.19
    },
    "status": "ok",
    "error": null,
-   "last_success": "2026-12-24T00:44+05:30",
-   "last_checked": "2026-12-24T00:44+05:30"
+   "last_success": "2026-12-24T16:20+05:30",
+   "last_checked": "2026-12-24T16:20+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
@@ -138,12 +138,12 @@
      }
     ]
    },
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "SourceError: No pepper rows found",
    "last_success": "2026-12-24T00:44+05:30",
-   "last_checked": "2026-12-24T00:44+05:30"
+   "last_checked": "2026-12-24T16:20+05:30"
   }
  },
- "generated": "2026-12-24T00:44+05:30",
+ "generated": "2026-12-24T16:20+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
