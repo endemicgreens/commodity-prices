@@ -71,43 +71,33 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T01:49+05:30",
-   "last_checked": "2027-01-02T01:49+05:30"
+   "last_success": "2027-01-02T16:14+05:30",
+   "last_checked": "2027-01-02T16:14+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
    "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
    "data": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "unit": "Rs per kg",
     "auctions": [
      {
-      "date": "2027-01-01",
-      "auctioneer": "Spice More Trading Company, Kumily",
-      "lots": 267.0,
-      "arrived_kg": 109301.9,
-      "sold_kg": 107183.3,
-      "max": 3213.0,
-      "min": 2518.0,
-      "avg": 2839.78
-     },
-     {
-      "date": "2027-01-01",
-      "auctioneer": "Idukki Dist.Traditional Cardamom Producer Company Ltd",
-      "lots": 250.0,
-      "arrived_kg": 63731.3,
-      "sold_kg": 62858.1,
-      "max": 3632.0,
-      "min": 2326.0,
-      "avg": 2809.89
+      "date": "2027-01-02",
+      "auctioneer": "Mas Enterprises, Vandanmettu",
+      "lots": 282.0,
+      "arrived_kg": 96440.0,
+      "sold_kg": 94645.7,
+      "max": 3509.0,
+      "min": 2422.0,
+      "avg": 2763.46
      }
     ],
-    "weighted_average": 2828.73
+    "weighted_average": 2763.46
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T01:49+05:30",
-   "last_checked": "2027-01-02T01:49+05:30"
+   "last_success": "2027-01-02T16:14+05:30",
+   "last_checked": "2027-01-02T16:14+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
@@ -140,10 +130,10 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T01:49+05:30",
-   "last_checked": "2027-01-02T01:49+05:30"
+   "last_success": "2027-01-02T16:14+05:30",
+   "last_checked": "2027-01-02T16:14+05:30"
   }
  },
- "generated": "2027-01-02T01:49+05:30",
+ "generated": "2027-01-02T16:14+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
