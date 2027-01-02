@@ -71,8 +71,8 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T16:14+05:30",
-   "last_checked": "2027-01-02T16:14+05:30"
+   "last_success": "2027-01-03T00:10+05:30",
+   "last_checked": "2027-01-03T00:10+05:30"
   },
   "cardamom": {
    "source": "Spices Board of India, daily e-auction prices of small cardamom",
@@ -90,14 +90,24 @@
       "max": 3509.0,
       "min": 2422.0,
       "avg": 2763.46
+     },
+     {
+      "date": "2027-01-02",
+      "auctioneer": "Header Systems (India) Limited, Nedumkandam",
+      "lots": 274.0,
+      "arrived_kg": 85144.8,
+      "sold_kg": 69964.2,
+      "max": 3746.0,
+      "min": 2390.0,
+      "avg": 2717.46
      }
     ],
-    "weighted_average": 2763.46
+    "weighted_average": 2743.91
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T16:14+05:30",
-   "last_checked": "2027-01-02T16:14+05:30"
+   "last_success": "2027-01-03T00:10+05:30",
+   "last_checked": "2027-01-03T00:10+05:30"
   },
   "pepper": {
    "source": "Spices Board of India, current market price of key spices",
@@ -130,10 +140,10 @@
    },
    "status": "ok",
    "error": null,
-   "last_success": "2027-01-02T16:14+05:30",
-   "last_checked": "2027-01-02T16:14+05:30"
+   "last_success": "2027-01-03T00:10+05:30",
+   "last_checked": "2027-01-03T00:10+05:30"
   }
  },
- "generated": "2027-01-02T16:14+05:30",
+ "generated": "2027-01-03T00:10+05:30",
  "note": "Figures are copied from the official sources named in each section, with their dates. Endemic Greens does not adjust, average (except the sold-quantity-weighted cardamom figure) or forecast them."
 }
